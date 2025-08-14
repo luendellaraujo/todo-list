@@ -1,0 +1,98 @@
+/* Importa a fonte Roboto do Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Reset básico para todos os elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: "Roboto", sans-serif;
+    outline: none;
+}
+
+/* Estilo do body */
+body {
+    background-color: blueviolet;
+}
+
+/* Container principal */
+.container {
+    background-color: #d1d1d1;
+    width: 500px;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 100px auto 0;
+}
+
+/* Estilização do campo de texto */
+input {
+    border: none;
+    border-radius: 5px;
+    width: 300px;
+    height: 40px;
+    padding-left: 10px;
+}
+
+/* Estilização do botão Adicionar */
+button {
+    border: none;
+    border-radius: 5px;
+    height: 40px;
+    background-color: #146499;
+    color: #fff;
+    font-size: 17px;
+    padding: 0 15px;
+    float: right;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+/* Efeito hover do Botão */
+button:hover {
+    opacity: 0.9;
+}
+
+/* Efeito quando botão é clicado */
+button:active {
+    opacity: 0.6;
+}
+
+/* Lista de tarefas */
+ul {
+    width: 100%;
+    margin-top: 30px;
+}
+
+/* Item da lista */
+li {
+    background-color: #F2F2F2;
+    box-shadow: 1px 4px 10px rgba(0, 0, 0, 0.2);
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+
+}
+
+/* Ícones (check/delete) */
+img {
+    height: 25px;
+    opacity: 0; /* Inicialmente invisíveis */
+    transition: opacity 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+/* Mostra os ícones quando o mouse passa sobre o item */
+li:hover img {
+    opacity: 1; /* Torna visível */
+}
+
+/* Classe para tarefas concluídas */
+.done {
+    background-color: #75f156;
+    text-decoration: line-through;
+}
